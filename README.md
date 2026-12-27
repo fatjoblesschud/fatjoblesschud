@@ -39,7 +39,7 @@ experiences and experimenting with new technologies.
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=fatjoblesschud&show_icons=true&theme=github_dark&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=fatjoblesschud&layout=compact&theme=github_dark&hide_border=true)
 
 ---
 
