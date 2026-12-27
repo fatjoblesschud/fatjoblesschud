@@ -35,11 +35,4 @@ experiences and experimenting with new technologies.
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=fatjoblesschud&theme=github-dark-blue&hide_border=true)
 
-### GitHub statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=fatjoblesschud&show_icons=true&theme=github_dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=fatjoblesschud&layout=compact&theme=github_dark&hide_border=true)
-
 ---
-
