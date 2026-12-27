@@ -8,7 +8,7 @@ experiences and experimenting with new technologies.
 
 ---
 
-![](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=blue&style=flat-square)
+![](https://komarev.com/ghpvc/?username=fatjoblesschud&color=blue&style=flat-square)
 
 ### Technologies & tools
 
@@ -33,11 +33,11 @@ experiences and experimenting with new technologies.
 
 ### GitHub contributions
 
-![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=github-dark-blue&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=fatjoblesschud&theme=github-dark-blue&hide_border=true)
 
 ### GitHub statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=fatjoblesschud&show_icons=true&theme=github_dark&hide_border=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark&hide_border=true)
 
